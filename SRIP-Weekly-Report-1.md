@@ -1,14 +1,14 @@
 
-### Student Name: Preksha Pandey
+**Student Name:** Preksha Pandey
  
-### Week of Internship: Week 1
+**Week of Internship:** Week 1
 
-### Activities: 
+**Activities: **
 
-### Issues/Challenges: 
+**Issues/Challenges: **
 
-### Targets Achieved: 
+**Targets Achieved: **
 
-### Technical Learnings: 
+**Technical Learnings: **
 
-### Behavioural Learnings: 
+**Behavioural Learnings: **
