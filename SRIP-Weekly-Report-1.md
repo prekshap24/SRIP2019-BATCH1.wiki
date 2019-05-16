@@ -3,12 +3,12 @@
  
 **Week of Internship:** Week 1
 
-**Activities: ** Running the experiment
+**Activities:** Running the experiment
 
-**Issues/Challenges: ** Understanding the experiment
+**Issues/Challenges:** Understanding the experiment
 
-**Targets Achieved: ** Ran the experiment
+**Targets Achieved:** Ran the experiment
 
-**Technical Learnings: ** HTML, CSS, JavaScript
+**Technical Learnings:** HTML, CSS, JavaScript
 
-**Behavioural Learnings: ** Teamwork
+**Behavioural Learnings:** Teamwork
