@@ -7,7 +7,7 @@
 **Activities**: 
 PROJECT 1: Implement the experiment of Linear Perceptron(Pattern Recognition) in JavaScript. In the experiment, some input is taken from the user, then the Perceptron algorithm is implemented on those inputs and the result achieved after applying the algorithm is given as the output. 
 
-**Issues/Challenges**: Plotting charts, implementation of the Perceptron Algorithm
+**Issues/Challenges**: Plotting dynamical charts in JavaScript, implementation of the Perceptron Algorithm
 
 **Targets Achieved**: I was successfully able to take all the inputs correctly from the user and I also created the UI for the experiment. I also completed one iteration of the Perceptron algorithm.
 
