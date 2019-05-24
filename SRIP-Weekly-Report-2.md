@@ -9,7 +9,7 @@ PROJECT 1: Implement the experiment of Linear Perceptron(Pattern Recognition) in
 
 **Issues/Challenges**: Plotting charts, implementation of the Perceptron Algorithm
 
-**Targets Achieved**: I was successfully able to take all the inputs correctly from the user and I also created the UI for the experiment.
+**Targets Achieved**: I was successfully able to take all the inputs correctly from the user and I also created the UI for the experiment. I also completed one iteration of the Perceptron algorithm.
 
 **Technical Learnings**: HTML, JavaScript, JavaScript Charts, Perceptron Algorithm
 
