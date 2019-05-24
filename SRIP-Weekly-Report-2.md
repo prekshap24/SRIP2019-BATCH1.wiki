@@ -4,7 +4,8 @@
 
 **Week of Internship**: Week 2
 
-**Activities**: Implement the experiment of Linear Perceptron(Pattern Recognition), which takes some user input and gives output, in JavaScript
+**Activities**: 
+PROJECT 1: Implement the experiment of Linear Perceptron(Pattern Recognition), which takes some user input and gives output, in JavaScript
 
 **Issues/Challenges**: Plotting charts, implementation of the Perceptron Algorithm
 
