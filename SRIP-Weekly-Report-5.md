@@ -3,12 +3,12 @@
 
 **Week of Internship:** Week 5
 
-**Activities: **
+**Activities:**
 
 **Issues/Challenges:**
 
-**Targets Achieved: **
+**Targets Achieved:**
 
-**Technical Learnings: **
+**Technical Learnings:**
 
-**Behavioural Learnings: **
+**Behavioural Learnings:**
